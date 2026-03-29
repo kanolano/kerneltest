@@ -1,0 +1,1 @@
+cmd_/home/tb/Documents/q2driver/dvt-driver.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/tb/Documents/q2driver/dvt-driver.ko /home/tb/Documents/q2driver/dvt-driver.o /home/tb/Documents/q2driver/dvt-driver.mod.o;  true

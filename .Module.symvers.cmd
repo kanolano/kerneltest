@@ -1,0 +1,1 @@
+cmd_/home/tb/Documents/q2driver/Module.symvers := sed 's/\.ko$$/\.o/' /home/tb/Documents/q2driver/modules.order | scripts/mod/modpost -m -a  -o /home/tb/Documents/q2driver/Module.symvers -e -i Module.symvers   -T -
